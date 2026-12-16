@@ -70658,7 +70658,7 @@ function logWarning(message) {
     core.info(`${warningPrefix}${message}`);
 }
 // Cache token authorized for all events that are tied to a ref
-// See GitHub Context https://help.github.com/actions/automating-your-workflow-with-github-actions/contexts-and-expression-syntax-for-github-actions#github-context
+// See GitHub Context https://docs.github.com/en/actions/reference/workflows-and-actions/contexts#github-context
 function isValidEvent() {
     return constants_1.RefKey in process.env && Boolean(process.env[constants_1.RefKey]);
 }

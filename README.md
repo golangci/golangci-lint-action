@@ -23,7 +23,7 @@ If you value it, consider supporting us; we appreciate it! :heart:
 ## How to use
 
 We recommend running this action in a job separate from other jobs (`go test`, etc.)
-because different jobs [run in parallel](https://help.github.com/en/actions/getting-started-with-github-actions/core-concepts-for-github-actions#job).
+because different jobs [run in parallel](https://docs.github.com/en/actions/get-started/understand-github-actions#jobs).
 
 Add a `.github/workflows/golangci-lint.yml` file with the following contents:
 
@@ -714,7 +714,7 @@ Inside our action, we perform three steps:
 2. The primary caching key looks like `golangci-lint.cache-{runner_os}-{working_directory}-{interval_number}-{go.mod_hash}`.
    The interval number ensures that we periodically invalidate our cache (every 7 days).
    The `go.mod` hash ensures that we invalidate the cache early — as soon as dependencies have changed.
-3. We use [restore keys](https://help.github.com/en/actions/configuring-and-managing-workflows/caching-dependencies-to-speed-up-workflows#matching-a-cache-key):
+3. We use [restore keys](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching#cache-key-matching):
    `golangci-lint.cache-{runner_os}-{working_directory}-{interval_number}-`.
    GitHub matches keys by prefix if there is no exact match for the primary cache.
 

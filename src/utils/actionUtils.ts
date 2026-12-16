@@ -31,7 +31,7 @@ export function logWarning(message: string): void {
 }
 
 // Cache token authorized for all events that are tied to a ref
-// See GitHub Context https://help.github.com/actions/automating-your-workflow-with-github-actions/contexts-and-expression-syntax-for-github-actions#github-context
+// See GitHub Context https://docs.github.com/en/actions/reference/workflows-and-actions/contexts#github-context
 export function isValidEvent(): boolean {
   return RefKey in process.env && Boolean(process.env[RefKey])
 }

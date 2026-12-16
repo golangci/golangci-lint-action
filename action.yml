@@ -1,4 +1,4 @@
-# https://docs.github.com/en/actions/creating-actions/metadata-syntax-for-github-actions
+# https://docs.github.com/en/actions/reference/workflows-and-actions/metadata-syntax
 name: "Golangci-lint"
 description: "Official golangci-lint action with line-attached annotations for found issues, caching, and parallel execution."
 author: "golangci"

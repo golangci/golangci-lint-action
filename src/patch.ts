@@ -1,13 +1,14 @@
 import * as core from "@actions/core"
 import * as github from "@actions/github"
-import { Context } from "@actions/github/lib/context"
 import * as pluginRetry from "@octokit/plugin-retry"
 import fs from "fs"
 import path from "path"
 import { dir } from "tmp"
 import { promisify } from "util"
 
-import { alterDiffPatch } from "./utils/diffUtils"
+import { alterDiffPatch } from "./utils/diffUtils.js"
+
+type Context = typeof github.context
 
 const writeFile = promisify(fs.writeFile)
 const createTempDir = promisify(dir)

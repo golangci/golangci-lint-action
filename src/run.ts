@@ -5,10 +5,10 @@ import * as fs from "fs"
 import * as path from "path"
 import { promisify } from "util"
 
-import { restoreCache, saveCache } from "./cache"
-import { install } from "./install"
-import { fetchPatch, isOnlyNewIssues } from "./patch"
-import * as plugins from "./plugins"
+import { restoreCache, saveCache } from "./cache.js"
+import { install } from "./install.js"
+import { fetchPatch, isOnlyNewIssues } from "./patch.js"
+import * as plugins from "./plugins.js"
 
 const execCommand = promisify(exec)
 

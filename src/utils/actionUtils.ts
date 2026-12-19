@@ -1,6 +1,6 @@
 import * as core from "@actions/core"
 
-import { RefKey, State } from "../constants"
+import { RefKey, State } from "../constants.js"
 
 export function isExactKeyMatch(key: string, cacheKey?: string): boolean {
   return !!(

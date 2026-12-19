@@ -40,12 +40,13 @@ export default defineConfig([{
         },
 
         parser: tsParser,
-        ecmaVersion: 2020,
-        sourceType: "commonjs",
+        ecmaVersion: 2023,
+        sourceType: "module",
     },
 
     rules: {
         "import/first": "error",
+        "import/no-unresolved": "off", // covered by tsc (NodeNext)
         "import/newline-after-import": "error",
         "import/no-duplicates": "error",
         "simple-import-sort/imports": "error",

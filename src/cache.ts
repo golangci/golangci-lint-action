@@ -4,8 +4,8 @@ import * as crypto from "crypto"
 import * as fs from "fs"
 import path from "path"
 
-import { Events, State } from "./constants"
-import * as utils from "./utils/actionUtils"
+import { Events, State } from "./constants.js"
+import * as utils from "./utils/actionUtils.js"
 
 function checksumFile(hashName: string, path: string): Promise<string> {
   return new Promise((resolve, reject) => {

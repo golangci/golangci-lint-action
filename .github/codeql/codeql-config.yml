@@ -1,0 +1,6 @@
+name: "CodeQL config"
+
+# `dist/` contains the bundled dependencies, the sources are analyzed in `src/`.
+paths-ignore:
+  - dist
+  - node_modules

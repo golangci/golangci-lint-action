@@ -3,7 +3,7 @@ import * as httpm from "@actions/http-client"
 import * as fs from "fs"
 import path from "path"
 
-import { InstallMode } from "./install"
+import { InstallMode } from "./install.js"
 
 // TODO: make a class
 export type Version = {

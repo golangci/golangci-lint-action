@@ -7,7 +7,7 @@ import path from "path"
 import { promisify } from "util"
 import which from "which"
 
-import { getVersion, VersionInfo } from "./version"
+import { getVersion, VersionInfo } from "./version.js"
 
 const execCommand = promisify(exec)
 
@@ -42,7 +42,7 @@ export async function install(): Promise<string> {
   const problemMatchers = core.getBooleanInput(`problem-matchers`)
 
   if (problemMatchers) {
-    const matchersPath = path.join(__dirname, "../..", "problem-matchers.json")
+    const matchersPath = path.join(import.meta.dirname, "../..", "problem-matchers.json")
     if (fs.existsSync(matchersPath)) {
       // Adds problem matchers.
       // https://github.com/actions/setup-go/blob/cdcb36043654635271a94b9a6d1392de5bb323a7/src/main.ts#L81-L83

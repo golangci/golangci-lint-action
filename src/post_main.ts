@@ -1,3 +1,3 @@
-import { postRun } from "./run"
+import { postRun } from "./run.js"
 
 postRun()

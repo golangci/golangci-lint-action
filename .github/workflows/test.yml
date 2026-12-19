@@ -41,8 +41,8 @@ jobs:
         version:
           - ""
           - "latest"
-          - "v2.13"
-          - "v2.13.2"
+          - "v2.16"
+          - "v2.16.0"
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -73,8 +73,8 @@ jobs:
         version:
           - ""
           - "latest"
-          - "v2.13.2"
-          - "dfd21f102e8031c6d4d1c8ec1d3e75c29197855c"
+          - "v2.16.0"
+          - "a6dc024d78db02da42e6ded2fe2ec910e88322c4"
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -134,8 +134,8 @@ jobs:
         version:
           - ""
           - "latest"
-          - "v2.13"
-          - "v2.13.2"
+          - "v2.16"
+          - "v2.16.0"
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

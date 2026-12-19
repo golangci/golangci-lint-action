@@ -56,7 +56,5 @@
     "prettier": "^3.8.2",
     "typescript": "^5.9.3"
   },
-  "overrides": {
-    "undici": "^7.16.0"
-  }
+  "overrides": {}
 }

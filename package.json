@@ -1,6 +1,6 @@
 {
   "name": "golanci-lint-action",
-  "version": "9.3.0",
+  "version": "10.0.0",
   "private": true,
   "description": "golangci-lint github action",
   "main": "dist/main.js",

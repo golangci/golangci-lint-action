@@ -36,9 +36,7 @@
     "@octokit/plugin-retry": "^8.1.1",
     "@types/node": "^25.0.10",
     "@types/semver": "^7.7.1",
-    "@types/tmp": "^0.2.6",
     "@types/which": "^3.0.4",
-    "tmp": "^0.2.7",
     "which": "^7.0.0",
     "yaml": "^2.9.0"
   },

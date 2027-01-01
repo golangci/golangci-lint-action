@@ -137,7 +137,7 @@ async function installBin(versionInfo: VersionInfo): Promise<string> {
 
   const archivePath = await tc.downloadTool(assetURL)
 
-  let extractedDir = ""
+  let extractedDir: string
   let repl = /\.tar\.gz$/
   if (assetURL.endsWith("zip")) {
     extractedDir = await tc.extractZip(archivePath, process.env.HOME)

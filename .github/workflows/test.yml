@@ -22,7 +22,8 @@ jobs:
         with:
           persist-credentials: false
       - run: |
-          npm install
+          # use --legacy-peer-deps only because eslint10 and eslint-plugin-import
+          npm install --legacy-peer-deps
           npm run all
 
       # Fail the build if there are changes.

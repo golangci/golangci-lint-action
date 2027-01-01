@@ -152,7 +152,7 @@ const fetchVersionMapping = async (): Promise<VersionMapping> => {
     const body = await response.readBody()
     return JSON.parse(body)
   } catch (exc) {
-    throw new Error(`failed to get action config: ${exc.message}`)
+    throw new Error(`failed to get action config: ${exc.message}`, { cause: exc })
   }
 }
 

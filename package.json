@@ -44,8 +44,9 @@
     "@eslint/compat": "^2.1.1",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.32.1",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "@typescript/native": "npm:typescript@7.1",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
@@ -54,7 +55,7 @@
     "eslint-plugin-simple-import-sort": "^14.0.0",
     "globals": "^17.15.1",
     "prettier": "^3.10.3",
-    "typescript": "^7.1.2"
+    "typescript": "^6.0.3"
   },
   "overrides": {}
 }
